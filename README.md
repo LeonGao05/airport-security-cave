@@ -10,7 +10,7 @@ GitHub Pages link (after Pages is enabled):
 
 Or open the editor directly:
 
-`https://leongao05.github.io/airport-security-cave/cave-xr-editor.html?project=airport_security_front.json`
+`https://leongao05.github.io/airport-security-cave/play.html?project=airport_security_front.json`
 
 ## Keyboard scenarios
 
