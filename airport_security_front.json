@@ -1,0 +1,6221 @@
+{
+  "scenes": [
+    {
+      "id": "scene1",
+      "name": "Airport security · Front",
+      "room": {
+        "w": 3.2,
+        "h": 2.4,
+        "d": 2.4
+      },
+      "cameraPos": [
+        0,
+        1.5,
+        0.9
+      ],
+      "objects": [
+        {
+          "id": "obj17",
+          "type": "group",
+          "position": [
+            -0.8923648322049023,
+            0,
+            4.55
+          ],
+          "rotation": [
+            0,
+            3.141592653589793,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "interactions": [],
+          "blocksViewer": false,
+          "children": [
+            {
+              "id": "obj30",
+              "type": "box",
+              "position": [
+                -0.11,
+                0.05,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.4,
+                0.2,
+                0.6
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#141618",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj31",
+              "type": "box",
+              "position": [
+                0.11,
+                0.05,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.4,
+                0.2,
+                0.6
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#141618",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj21",
+              "type": "box",
+              "position": [
+                -0.09,
+                0.4,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.32,
+                1.2,
+                0.4
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#2a2e36",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj32",
+              "type": "box",
+              "position": [
+                0.09,
+                0.4,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.32,
+                1.2,
+                0.4
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#2a2e36",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj33",
+              "type": "box",
+              "position": [
+                0,
+                0.72,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.72,
+                0.28,
+                0.44
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#2a2e36",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj34",
+              "type": "box",
+              "position": [
+                0,
+                0.8,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.76,
+                0.12,
+                0.48
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#121417",
+              "opacity": 1,
+              "metalness": 0.2,
+              "roughness": 0.7,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj35",
+              "type": "box",
+              "position": [
+                0,
+                0.8,
+                0.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.12,
+                0.1,
+                0.06
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#c9a227",
+              "opacity": 1,
+              "metalness": 0.4,
+              "roughness": 0.5,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj18",
+              "type": "box",
+              "position": [
+                0,
+                1.12,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.64,
+                1.12,
+                0.48
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#1f3b66",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj38",
+              "type": "box",
+              "position": [
+                0,
+                1.38,
+                0.04
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.12,
+                0.28
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#e8eef5",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj19",
+              "type": "box",
+              "position": [
+                0.12,
+                1.18,
+                0.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.14,
+                0.18,
+                0.04
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d7e2f0",
+              "opacity": 1,
+              "metalness": 0.15,
+              "roughness": 0.6,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj39",
+              "type": "box",
+              "position": [
+                0.12,
+                1.18,
+                0.145
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.1,
+                0.1,
+                0.02
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#c9a227",
+              "opacity": 1,
+              "metalness": 0.5,
+              "roughness": 0.4,
+              "emissiveIntensity": 0.15
+            },
+            {
+              "id": "obj41",
+              "type": "box",
+              "position": [
+                -0.21,
+                1.1,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.28,
+                1,
+                0.28
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#152841",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj42",
+              "type": "box",
+              "position": [
+                0.21,
+                1.1,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.28,
+                1,
+                0.28
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#152841",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj45",
+              "type": "sphere",
+              "position": [
+                -0.21,
+                0.82,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.17,
+                0.17,
+                0.17
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d9a77f",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj46",
+              "type": "sphere",
+              "position": [
+                0.21,
+                0.82,
+                0.05
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.17,
+                0.17,
+                0.17
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d9a77f",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj47",
+              "type": "box",
+              "position": [
+                0,
+                1.44,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.18,
+                0.2,
+                0.18
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d9a77f",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj20",
+              "type": "sphere",
+              "position": [
+                0,
+                1.6,
+                0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.367,
+                0.367,
+                0.367
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d9a77f",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj48",
+              "type": "sphere",
+              "position": [
+                0,
+                1.68,
+                -0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.333,
+                0.133,
+                0.3
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#1a1612",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 1,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj49",
+              "type": "box",
+              "position": [
+                0,
+                1.74,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.48,
+                0.2,
+                0.48
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#152841",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.75,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj50",
+              "type": "box",
+              "position": [
+                0,
+                1.68,
+                0.12
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.52,
+                0.06,
+                0.24
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#101c30",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.75,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj51",
+              "type": "box",
+              "position": [
+                0,
+                1.76,
+                0.13
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.1,
+                0.08,
+                0.04
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#c9a227",
+              "opacity": 1,
+              "metalness": 0.5,
+              "roughness": 0.4,
+              "emissiveIntensity": 0.2
+            }
+          ]
+        },
+        {
+          "id": "obj23",
+          "type": "image",
+          "position": [
+            -0.1582384291579641,
+            2.2896605123258045,
+            2.492779449813378
+          ],
+          "rotation": [
+            0,
+            3.141592653589793,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "interactions": [],
+          "blocksViewer": false,
+          "imageData": "security_check_sign.png"
+        },
+        {
+          "id": "obj24",
+          "type": "departuresBoard",
+          "position": [
+            -3.0794549074408275,
+            1.96,
+            1.2
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            0.8
+          ],
+          "interactions": [],
+          "blocksViewer": false,
+          "water": {
+            "interval": 2.5,
+            "rows": 6
+          }
+        },
+        {
+          "id": "obj8",
+          "type": "box",
+          "position": [
+            0.5553145093949159,
+            0.82,
+            3.6021260480288655
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            7.7708913033373666,
+            0.1,
+            1.05
+          ],
+          "interactions": [],
+          "blocksViewer": true,
+          "color": "#1c1c1c",
+          "opacity": 1,
+          "metalness": 0.05,
+          "roughness": 0.85,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj11",
+          "type": "box",
+          "position": [
+            -1.15,
+            0.3107379486905016,
+            3.8458245532166067
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.18,
+            1.8700813441049686,
+            0.18
+          ],
+          "interactions": [],
+          "blocksViewer": true,
+          "color": "#5a5f68",
+          "opacity": 1,
+          "metalness": 0.4,
+          "roughness": 0.55,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj12",
+          "type": "box",
+          "position": [
+            1,
+            0.41999999999999993,
+            3.97
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.18,
+            1.4,
+            0.18
+          ],
+          "interactions": [],
+          "blocksViewer": true,
+          "color": "#5a5f68",
+          "opacity": 1,
+          "metalness": 0.4,
+          "roughness": 0.55,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj13",
+          "type": "box",
+          "position": [
+            -1.15,
+            0.32675724939242035,
+            3.343192733692821
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.18,
+            1.8236041275349393,
+            0.18
+          ],
+          "interactions": [],
+          "blocksViewer": true,
+          "color": "#5a5f68",
+          "opacity": 1,
+          "metalness": 0.4,
+          "roughness": 0.55,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj14",
+          "type": "box",
+          "position": [
+            1,
+            0.41999999999999993,
+            3.53
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.18,
+            1.4,
+            0.18
+          ],
+          "interactions": [],
+          "blocksViewer": true,
+          "color": "#5a5f68",
+          "opacity": 1,
+          "metalness": 0.4,
+          "roughness": 0.55,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj15",
+          "type": "box",
+          "position": [
+            0.28564424506158403,
+            0.7799999999999999,
+            3.601482992213774
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            9.467599998488993,
+            0.08,
+            1.5637742131873844
+          ],
+          "interactions": [],
+          "blocksViewer": true,
+          "color": "#707880",
+          "opacity": 1,
+          "metalness": 0.45,
+          "roughness": 0.5,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj2",
+          "type": "box",
+          "position": [
+            1.0585882283401837,
+            0.9750702749896032,
+            3.607565690962338
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.9603552629292482,
+            3.9002810999584128,
+            2.4
+          ],
+          "interactions": [],
+          "blocksViewer": true,
+          "color": "#8d929a",
+          "opacity": 1,
+          "metalness": 0.35,
+          "roughness": 0.55,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj6",
+          "type": "box",
+          "position": [
+            1.0585882283401837,
+            0.16715490428393195,
+            3.6161886230901503
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.190985293862101,
+            0.6686196171357278,
+            2.8658380368949707
+          ],
+          "interactions": [],
+          "blocksViewer": true,
+          "color": "#1a1d22",
+          "opacity": 1,
+          "metalness": 0.3,
+          "roughness": 0.7,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj52",
+          "type": "box",
+          "position": [
+            0.528260927972642,
+            1.219579001384955,
+            3.583179055312778
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.10426476051908895,
+            1.5953259309036438,
+            1.7108602203039647
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "color": "#202122",
+          "opacity": 1,
+          "metalness": 0,
+          "roughness": 1,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj60",
+          "type": "box",
+          "position": [
+            0.03706570276329946,
+            -0.03,
+            2.6
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            18.77763674343807,
+            0.12,
+            13.60254962998139
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "color": "#3a3d42",
+          "opacity": 1,
+          "metalness": 0,
+          "roughness": 0.95,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj61",
+          "type": "box",
+          "position": [
+            0,
+            1.15,
+            5.15
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            18.82032718631107,
+            6.30724241501977,
+            0.16
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "color": "#ffffff",
+          "opacity": 1,
+          "metalness": 0,
+          "roughness": 0.92,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj75",
+          "type": "group",
+          "position": [
+            3.294553677737743,
+            0,
+            1.9098083807668422
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "children": [
+            {
+              "id": "obj62",
+              "type": "box",
+              "position": [
+                -0.08,
+                0.04,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.28,
+                0.16,
+                0.44
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj63",
+              "type": "box",
+              "position": [
+                0.08,
+                0.04,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.28,
+                0.16,
+                0.44
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj64",
+              "type": "box",
+              "position": [
+                -0.07,
+                0.36,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.24,
+                1.04,
+                0.28
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#1f2937",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj65",
+              "type": "box",
+              "position": [
+                0.07,
+                0.36,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.24,
+                1.04,
+                0.28
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#1f2937",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj66",
+              "type": "box",
+              "position": [
+                0,
+                0.66,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.56,
+                0.24,
+                0.32
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#1f2937",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj67",
+              "type": "box",
+              "position": [
+                0,
+                1.05,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.6,
+                1,
+                0.36
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#2563eb",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj68",
+              "type": "box",
+              "position": [
+                -0.18,
+                1,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.18,
+                0.88,
+                0.18
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#2563eb",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj69",
+              "type": "box",
+              "position": [
+                0.18,
+                1,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.18,
+                0.88,
+                0.18
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#2563eb",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj70",
+              "type": "sphere",
+              "position": [
+                -0.18,
+                0.76,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.117,
+                0.117,
+                0.117
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#e8b98a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj71",
+              "type": "sphere",
+              "position": [
+                0.18,
+                0.76,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.117,
+                0.117,
+                0.117
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#e8b98a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj72",
+              "type": "box",
+              "position": [
+                0,
+                1.34,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.14,
+                0.16,
+                0.14
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#e8b98a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj73",
+              "type": "sphere",
+              "position": [
+                0,
+                1.48,
+                0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.3,
+                0.3,
+                0.3
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#e8b98a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj74",
+              "type": "sphere",
+              "position": [
+                0,
+                1.55,
+                -0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.267,
+                0.1,
+                0.233
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 1,
+              "emissiveIntensity": 0
+            }
+          ]
+        },
+        {
+          "id": "obj90",
+          "type": "group",
+          "position": [
+            2.15,
+            0,
+            1.9960308710743209
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "children": [
+            {
+              "id": "obj76",
+              "type": "box",
+              "position": [
+                -0.08,
+                0.0376,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.263,
+                0.15,
+                0.414
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj77",
+              "type": "box",
+              "position": [
+                0.08,
+                0.0376,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.263,
+                0.15,
+                0.414
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj78",
+              "type": "box",
+              "position": [
+                -0.07,
+                0.3384,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.226,
+                0.978,
+                0.263
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#374151",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj79",
+              "type": "box",
+              "position": [
+                0.07,
+                0.3384,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.226,
+                0.978,
+                0.263
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#374151",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj80",
+              "type": "box",
+              "position": [
+                0,
+                0.6204,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.526,
+                0.226,
+                0.301
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#374151",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj81",
+              "type": "box",
+              "position": [
+                0,
+                0.987,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.564,
+                0.94,
+                0.338
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#dc2626",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj82",
+              "type": "box",
+              "position": [
+                -0.1692,
+                0.94,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.169,
+                0.827,
+                0.169
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#dc2626",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj83",
+              "type": "box",
+              "position": [
+                0.1692,
+                0.94,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.169,
+                0.827,
+                0.169
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#dc2626",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj84",
+              "type": "sphere",
+              "position": [
+                -0.1692,
+                0.7144,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d4a574",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj85",
+              "type": "sphere",
+              "position": [
+                0.1692,
+                0.7144,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d4a574",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj86",
+              "type": "box",
+              "position": [
+                0,
+                1.2596,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.132,
+                0.15,
+                0.132
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d4a574",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj87",
+              "type": "sphere",
+              "position": [
+                0,
+                1.3912,
+                0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.282,
+                0.282,
+                0.282
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d4a574",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj88",
+              "type": "sphere",
+              "position": [
+                0,
+                1.457,
+                -0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.251,
+                0.094,
+                0.219
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#3f2a1d",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 1,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj89",
+              "type": "box",
+              "position": [
+                0,
+                1.0152,
+                -0.12
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.414,
+                0.526,
+                0.188
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#334155",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            }
+          ]
+        },
+        {
+          "id": "obj104",
+          "type": "group",
+          "position": [
+            2.747651660250666,
+            0,
+            1.7987987190087193
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "children": [
+            {
+              "id": "obj91",
+              "type": "box",
+              "position": [
+                -0.08,
+                0.042,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.294,
+                0.168,
+                0.462
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj92",
+              "type": "box",
+              "position": [
+                0.08,
+                0.042,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.294,
+                0.168,
+                0.462
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj93",
+              "type": "box",
+              "position": [
+                -0.07,
+                0.378,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.252,
+                1.092,
+                0.294
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#1e3a8a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj94",
+              "type": "box",
+              "position": [
+                0.07,
+                0.378,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.252,
+                1.092,
+                0.294
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#1e3a8a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj95",
+              "type": "box",
+              "position": [
+                0,
+                0.693,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.588,
+                0.252,
+                0.336
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#1e3a8a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj96",
+              "type": "box",
+              "position": [
+                0,
+                1.1025,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.63,
+                1.05,
+                0.378
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#0ea5e9",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj97",
+              "type": "box",
+              "position": [
+                -0.189,
+                1.05,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.189,
+                0.924,
+                0.189
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#0ea5e9",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj98",
+              "type": "box",
+              "position": [
+                0.189,
+                1.05,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.189,
+                0.924,
+                0.189
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#0ea5e9",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj99",
+              "type": "sphere",
+              "position": [
+                -0.189,
+                0.798,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.123,
+                0.123,
+                0.123
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#c68642",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj100",
+              "type": "sphere",
+              "position": [
+                0.189,
+                0.798,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.123,
+                0.123,
+                0.123
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#c68642",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj101",
+              "type": "box",
+              "position": [
+                0,
+                1.407,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.147,
+                0.168,
+                0.147
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#c68642",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj102",
+              "type": "sphere",
+              "position": [
+                0,
+                1.554,
+                0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.315,
+                0.315,
+                0.315
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#c68642",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj103",
+              "type": "sphere",
+              "position": [
+                0,
+                1.6275,
+                -0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.28,
+                0.105,
+                0.245
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#1f1308",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 1,
+              "emissiveIntensity": 0
+            }
+          ]
+        },
+        {
+          "id": "obj118",
+          "type": "group",
+          "position": [
+            3.7876348110148355,
+            0,
+            2.0498242450263175
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "children": [
+            {
+              "id": "obj105",
+              "type": "box",
+              "position": [
+                -0.08,
+                0.0388,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.272,
+                0.155,
+                0.427
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj106",
+              "type": "box",
+              "position": [
+                0.08,
+                0.0388,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.272,
+                0.155,
+                0.427
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj107",
+              "type": "box",
+              "position": [
+                -0.07,
+                0.3492,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.233,
+                1.009,
+                0.272
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#44403c",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj108",
+              "type": "box",
+              "position": [
+                0.07,
+                0.3492,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.233,
+                1.009,
+                0.272
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#44403c",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj109",
+              "type": "box",
+              "position": [
+                0,
+                0.6402,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.543,
+                0.233,
+                0.31
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#44403c",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj110",
+              "type": "box",
+              "position": [
+                0,
+                1.0185,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.582,
+                0.97,
+                0.349
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#16a34a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj111",
+              "type": "box",
+              "position": [
+                -0.1746,
+                0.97,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.175,
+                0.854,
+                0.175
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#16a34a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj112",
+              "type": "box",
+              "position": [
+                0.1746,
+                0.97,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.175,
+                0.854,
+                0.175
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#16a34a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj113",
+              "type": "sphere",
+              "position": [
+                -0.1746,
+                0.7372,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.113,
+                0.113,
+                0.113
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#f0c9a0",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj114",
+              "type": "sphere",
+              "position": [
+                0.1746,
+                0.7372,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.113,
+                0.113,
+                0.113
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#f0c9a0",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj115",
+              "type": "box",
+              "position": [
+                0,
+                1.2998,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.136,
+                0.155,
+                0.136
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#f0c9a0",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj116",
+              "type": "sphere",
+              "position": [
+                0,
+                1.4356,
+                0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.291,
+                0.291,
+                0.291
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#f0c9a0",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj117",
+              "type": "sphere",
+              "position": [
+                0,
+                1.5035,
+                -0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.259,
+                0.097,
+                0.226
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#27272a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 1,
+              "emissiveIntensity": 0
+            }
+          ]
+        },
+        {
+          "id": "obj133",
+          "type": "group",
+          "position": [
+            4.220423641244318,
+            0,
+            1.810561089807625
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "children": [
+            {
+              "id": "obj119",
+              "type": "box",
+              "position": [
+                -0.08,
+                0.0408,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.286,
+                0.163,
+                0.449
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj120",
+              "type": "box",
+              "position": [
+                0.08,
+                0.0408,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.286,
+                0.163,
+                0.449
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#111827",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.9,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj121",
+              "type": "box",
+              "position": [
+                -0.07,
+                0.3672,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.245,
+                1.061,
+                0.286
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#0f172a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj122",
+              "type": "box",
+              "position": [
+                0.07,
+                0.3672,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.245,
+                1.061,
+                0.286
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#0f172a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj123",
+              "type": "box",
+              "position": [
+                0,
+                0.6732,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.571,
+                0.245,
+                0.326
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#0f172a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj124",
+              "type": "box",
+              "position": [
+                0,
+                1.071,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.612,
+                1.02,
+                0.367
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#7c3aed",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj125",
+              "type": "box",
+              "position": [
+                -0.1836,
+                1.02,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.184,
+                0.898,
+                0.184
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#7c3aed",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj126",
+              "type": "box",
+              "position": [
+                0.1836,
+                1.02,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.184,
+                0.898,
+                0.184
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#7c3aed",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.8,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj127",
+              "type": "sphere",
+              "position": [
+                -0.1836,
+                0.7752,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.119,
+                0.119,
+                0.119
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#dbb07a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj128",
+              "type": "sphere",
+              "position": [
+                0.1836,
+                0.7752,
+                0.03
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.119,
+                0.119,
+                0.119
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#dbb07a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj129",
+              "type": "box",
+              "position": [
+                0,
+                1.3668,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.143,
+                0.163,
+                0.143
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#dbb07a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj130",
+              "type": "sphere",
+              "position": [
+                0,
+                1.5096,
+                0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.306,
+                0.306,
+                0.306
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#dbb07a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj131",
+              "type": "sphere",
+              "position": [
+                0,
+                1.581,
+                -0.01
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.272,
+                0.102,
+                0.238
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#d1d5db",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 1,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj132",
+              "type": "box",
+              "position": [
+                0,
+                1.1016,
+                -0.12
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.449,
+                0.571,
+                0.204
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#334155",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            }
+          ]
+        },
+        {
+          "id": "obj200",
+          "type": "group",
+          "position": [
+            1.95,
+            0.82,
+            3.6
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "children": [
+            {
+              "id": "obj201",
+              "type": "box",
+              "position": [
+                0,
+                0.18,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.32
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#22c55e",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.75,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj202",
+              "type": "box",
+              "position": [
+                0,
+                0.36,
+                0.02
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.44,
+                0.16,
+                0.24
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#16a34a",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj203",
+              "type": "box",
+              "position": [
+                0,
+                0.12,
+                0.1
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.28,
+                0.08
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#15803d",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj204",
+              "type": "box",
+              "position": [
+                -0.1,
+                0.22,
+                -0.1
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.08,
+                0.44,
+                0.04
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#14532d",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            },
+            {
+              "id": "obj205",
+              "type": "box",
+              "position": [
+                0.1,
+                0.22,
+                -0.1
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.08,
+                0.44,
+                0.04
+              ],
+              "interactions": [
+                {
+                  "triggerType": "always",
+                  "triggerParam": {
+                    "radius": 1,
+                    "targetId": ""
+                  },
+                  "actionType": "animate",
+                  "actionParam": {
+                    "animation": "none",
+                    "animParams": {
+                      "dirX": 0,
+                      "dirY": 1,
+                      "dirZ": 0,
+                      "distance": 0.25,
+                      "speed": 1.5,
+                      "mode": "pingpong",
+                      "axisX": 0,
+                      "axisY": 1,
+                      "axisZ": 0,
+                      "rotSpeed": 70,
+                      "amplitude": 0.15,
+                      "pulseSpeed": 3
+                    },
+                    "message": "",
+                    "color": "#ff5a5a",
+                    "targetId": "",
+                    "sceneId": ""
+                  }
+                }
+              ],
+              "blocksViewer": false,
+              "color": "#14532d",
+              "opacity": 1,
+              "metalness": 0,
+              "roughness": 0.85,
+              "emissiveIntensity": 0
+            }
+          ]
+        },
+        {
+          "id": "obj210",
+          "type": "box",
+          "position": [
+            -0.2,
+            2.05,
+            4.25
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.04,
+            0.04,
+            0.04
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "color": "#ffffff",
+          "opacity": 0.01,
+          "metalness": 0,
+          "roughness": 0.85,
+          "emissiveIntensity": 0
+        },
+        {
+          "id": "obj220",
+          "type": "text",
+          "position": [
+            0,
+            1.5,
+            2.55
+          ],
+          "rotation": [
+            0,
+            3.141592653589793,
+            0
+          ],
+          "scale": [
+            2.8,
+            2.8,
+            2.8
+          ],
+          "interactions": [
+            {
+              "triggerType": "always",
+              "triggerParam": {
+                "radius": 1,
+                "targetId": ""
+              },
+              "actionType": "animate",
+              "actionParam": {
+                "animation": "none",
+                "animParams": {
+                  "dirX": 0,
+                  "dirY": 1,
+                  "dirZ": 0,
+                  "distance": 0.25,
+                  "speed": 1.5,
+                  "mode": "pingpong",
+                  "axisX": 0,
+                  "axisY": 1,
+                  "axisZ": 0,
+                  "rotSpeed": 70,
+                  "amplitude": 0.15,
+                  "pulseSpeed": 3
+                },
+                "message": "",
+                "color": "#ff5a5a",
+                "targetId": "",
+                "sceneId": ""
+              },
+              "_cond": true,
+              "_prevCond": true
+            }
+          ],
+          "blocksViewer": false,
+          "text": "您的航班已关闭登机口"
+        }
+      ],
+      "water": {
+        "enabled": false,
+        "playback": "auto",
+        "presetId": "",
+        "presetName": "",
+        "outdoor": {
+          "enabled": false,
+          "groundY": 0,
+          "r0": 2,
+          "r1": 2,
+          "rampMin": 0,
+          "delaySec": 0,
+          "maxDepth": 1.5,
+          "color": "muddy",
+          "waves": 0.04,
+          "showInAR": "auto"
+        }
+      },
+      "participant": {
+        "speed": 1,
+        "area": {
+          "w": 6,
+          "d": 8
+        }
+      },
+      "keyElementsOnly": true,
+      "secScenario": {
+        "bagId": "obj200",
+        "bubbleId": "obj210",
+        "gateId": "obj220",
+        "officerId": "obj17",
+        "signId": "obj23",
+        "start": [
+          1.95,
+          0.82,
+          3.6
+        ],
+        "mid": [
+          1.06,
+          0.82,
+          3.6
+        ],
+        "end": [
+          -0.8923648322049023,
+          0.82,
+          3.85
+        ]
+      }
+    }
+  ],
+  "activeSceneIndex": 0,
+  "envPresets": {
+    "day": {
+      "bg": 16777215,
+      "ambient": {
+        "color": 16777215,
+        "intensity": 0.55
+      },
+      "dir": {
+        "color": 16773853,
+        "intensity": 1.3
+      },
+      "rain": false
+    },
+    "cloudy": {
+      "bg": 11121340,
+      "ambient": {
+        "color": 14080736,
+        "intensity": 0.65
+      },
+      "dir": {
+        "color": 15133422,
+        "intensity": 0.3
+      },
+      "rain": false
+    },
+    "night": {
+      "bg": 790816,
+      "ambient": {
+        "color": 1713216,
+        "intensity": 0.12
+      },
+      "dir": {
+        "color": 4878256,
+        "intensity": 0.22
+      },
+      "rain": false
+    },
+    "rain": {
+      "bg": 4870748,
+      "ambient": {
+        "color": 3817544,
+        "intensity": 0.35
+      },
+      "dir": {
+        "color": 5925496,
+        "intensity": 0.18
+      },
+      "rain": false
+    }
+  }
+}

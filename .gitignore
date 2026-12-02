@@ -1,0 +1,6 @@
+localhost.pem
+localhost-key.pem
+_live.json
+.cave_blobs/
+*.pem
+.DS_Store
