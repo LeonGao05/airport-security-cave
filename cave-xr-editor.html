@@ -9913,7 +9913,9 @@ wlInit();
 (() => {
   const proj = urlParams.get('project');
   if (proj && !isPopup && /^https?:$/.test(location.protocol)) {
-    xrLoadProjectURL('/' + encodeURIComponent(proj.replace(/^\/+/, '')), proj);
+    // relative to this HTML file so GitHub Pages subpaths work (not site root "/")
+    const base = location.pathname.replace(/[^/]*$/, '');
+    xrLoadProjectURL(base + encodeURIComponent(proj.replace(/^\/+/, '')), proj);
   }
 })();
 // console / scripting hook, e.g. caveWater.preset('banjiha'); caveWater.play()
